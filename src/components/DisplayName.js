@@ -14,7 +14,7 @@ const DisplayName = ({ initialName }) => {
 
   return (
     <div>
-      <h1>Display Name</h1>
+      <h1>Full Name Display</h1>
       <form onSubmit={handleSubmit}>
         <div style={{ marginBottom: '10px' }}>
             <label>First Name:</label>
